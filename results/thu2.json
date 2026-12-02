@@ -3,7 +3,7 @@
   "protocol": 2,
   "seed": 0,
   "config": {
-    "note": "Thêm 200 ảnh mô phỏng để xem AP50 trên ảnh thật có tăng không.",
+    "note": "Thêm 100 ảnh mô phỏng để xem AP50 trên ảnh thật có tăng không.",
     "real": 1,
     "synth": {
       "count": 100
